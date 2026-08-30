@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Harsh Pandey — The Dual World // From Real Life to Digital</title>
+  <meta name="title" content="Harsh Pandey — The Dual World // From Real Life to Digital">
+  <meta name="description" content="Harsh Pandey is a Computer Science Engineering student at Lovely Professional University exploring C++, DSA, systems, and cybersecurity, with a competitive mindset shaped by athletics.">
+  <meta name="keywords" content="Harsh Pandey, Portfolio, Dual World, Computer Science, Lovely Professional University, C++, DSA, Cybersecurity, Ethical Hacking, Systems Engineering">
+  <meta name="author" content="Harsh Pandey">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Harsh-Pandey-2007">
+  <meta property="og:title" content="Harsh Pandey — The Dual World // From Real Life to Digital">
+  <meta property="og:description" content="The Person Behind The System. Explore the journey from athletic track and physical discipline to systems code and cybersecurity.">
+  <meta property="og:image" content="assets/og-image.svg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Harsh Pandey — The Dual World // From Real Life to Digital">
+  <meta property="twitter:description" content="The Person Behind The System. Explore the journey from athletic track and physical discipline to systems code and cybersecurity.">
+  <meta property="twitter:image" content="assets/og-image.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <meta name="theme-color" content="#07080b">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Harsh Pandey",
+    "jobTitle": "B.Tech Computer Science Engineering Student",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Lovely Professional University"
+    },
+    "url": "https://github.com/Harsh-Pandey-2007",
+    "sameAs": [
+      "https://github.com/Harsh-Pandey-2007",
+      "https://www.linkedin.com/in/harshpandey9792/"
+    ],
+    "knowsAbout": [
+      "C++",
+      "Data Structures and Algorithms",
+      "Cybersecurity",
+      "Ethical Hacking",
+      "Python",
+      "PostgreSQL",
+      "Systems Engineering"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip to Main Content Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Dual World Path Canvas Background -->
+  <div id="webgl-canvas-container" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Site Header & Floating Navigation -->
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <!-- Monogram Brand -->
+      <a href="#home" class="brand-logo" aria-label="Harsh Pandey Home">
+        <div class="brand-icon">
+          <i data-lucide="layers" style="width: 18px; height: 18px;"></i>
+        </div>
+        <span>HP <span style="color: var(--accent-cyan); opacity: 0.8;">//</span> DUAL WORLD</span>
+      </a>
+
+      <!-- Desktop Navigation Pill -->
+      <nav class="nav-pill" role="navigation" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">01 // ABOUT</a>
+        <a href="#mindset" class="nav-link">02 // MINDSET</a>
+        <a href="#education" class="nav-link">03 // EDUCATION</a>
+        <a href="#skills" class="nav-link">04 // SKILLS</a>
+        <a href="#security" class="nav-link">05 // SECURITY</a>
+        <a href="#projects" class="nav-link">06 // WORK</a>
+        <a href="#beyond" class="nav-link">07 // BEYOND</a>
+        <a href="#contact" class="nav-link">08 // CONNECT</a>
+      </nav>
+
+      <!-- Right Controls & Status Indicator -->
+      <div class="nav-controls">
+        <button class="btn-resume-view" data-open-modal="resume" style="padding: 0.35rem 0.85rem; font-size: 0.72rem; margin-right: 0.5rem;" aria-label="View Resume & CV">
+          <i data-lucide="file-text" style="width: 13px; height: 13px;"></i>
+          <span>RESUME</span>
+        </button>
+
+        <div class="btn-status-indicator" title="Current Academic Status">
+          <span class="status-dot"></span>
+          <span>2ND YEAR CSE • CYBERSECURITY</span>
+        </div>
+
+        <button class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Drawer">
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link"><span>00 // HOME</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#about" class="mobile-nav-link"><span>01 // WHO I AM</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#mindset" class="mobile-nav-link"><span>02 // THE MINDSET</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#education" class="mobile-nav-link"><span>03 // EDUCATION</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#skills" class="mobile-nav-link"><span>04 // SKILLS</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#security" class="mobile-nav-link"><span>05 // SECURITY</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#projects" class="mobile-nav-link"><span>06 // SELECTED WORK</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#beyond" class="mobile-nav-link"><span>07 // BEYOND THE SCREEN</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#contact" class="mobile-nav-link"><span>08 // CONNECT</span> <i data-lucide="arrow-up-right"></i></a>
+      <a href="#resume" class="mobile-nav-link" data-open-modal="resume"><span>09 // RESUME &amp; CV</span> <i data-lucide="file-text"></i></a>
+    </nav>
+    <div class="mobile-nav-meta">
+      <p>HARSH PANDEY — THE DUAL WORLD</p>
+      <p style="color: var(--accent-cyan); margin-top: 0.25rem;">pandeyharshvij@gmail.com</p>
+    </div>
+  </div>
+
+  <!-- Main Content Wrapper -->
+  <main class="content-wrapper" id="main-content">
+
+    <!-- ====================================================================
+         HERO SECTION: DUAL WORLD HERO
+         ==================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-init">
+          <!-- Live Telemetry Strip -->
+          <div class="hero-telemetry-strip">
+            <div class="telemetry-item">
+              <i data-lucide="shield" style="width: 14px; height: 14px; color: var(--accent-cyan);"></i>
+              STATUS: <span>2ND YEAR B.TECH CSE</span>
+            </div>
+            <div class="telemetry-item">
+              <i data-lucide="cpu" style="width: 14px; height: 14px; color: var(--accent-blue);"></i>
+              FOCUS: <span>C++ • DSA • SYSTEMS • SECURITY</span>
+            </div>
+            <div class="telemetry-item">
+              <i data-lucide="clock" style="width: 14px; height: 14px; color: #fbbf24;"></i>
+              <span id="live-telemetry-clock">UTC --:--:--</span>
+            </div>
+          </div>
+
+          <!-- Hero Name -->
+          <h1 class="hero-name headline-gradient">
+            HARSH PANDEY
+          </h1>
+
+          <!-- Hero Core Message -->
+          <div class="hero-tagline-block">
+            <h2 class="hero-tagline-primary">
+              BUILDING.
+              <br>
+              LEARNING.
+              <br>
+              <span class="accent-word">MOVING FORWARD.</span>
+            </h2>
+            <p class="hero-subtext">
+              A Computer Science Engineering student exploring programming, data structures and cybersecurity, connecting physical discipline with computational systems.
+            </p>
+            <div class="hero-institution-badge">
+              <i data-lucide="graduation-cap" style="width: 16px; height: 16px; color: var(--accent-cyan);"></i>
+              <span>B.TECH CSE • LOVELY PROFESSIONAL UNIVERSITY • 2025 — 2029 • CURRENTLY: 2ND YEAR</span>
+            </div>
+          </div>
+
+          <!-- Hero CTAs -->
+          <div class="hero-cta-group">
+            <a href="#about" class="btn-primary">
+              <span>EXPLORE MY JOURNEY</span>
+              <i data-lucide="chevron-right" style="width: 16px; height: 16px;"></i>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <span>CONNECT</span>
+              <i data-lucide="arrow-down-right" style="width: 16px; height: 16px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Technical HUD Card -->
+        <div class="hero-hud-card reveal-init delay-200">
+          <div class="hud-header">
+            <div class="hud-dots">
+              <span class="hud-dot red"></span>
+              <span class="hud-dot yellow"></span>
+              <span class="hud-dot green"></span>
+            </div>
+            <span class="hud-label">TELEMETRY // HP-DUAL-01</span>
+          </div>
+
+          <div class="hud-specs-list">
+            <div class="hud-spec-row">
+              <span class="hud-spec-key"><i data-lucide="user" style="width: 13px; height: 13px;"></i> Identity</span>
+              <span class="hud-spec-val">Harsh Pandey</span>
+            </div>
+            <div class="hud-spec-row">
+              <span class="hud-spec-key"><i data-lucide="book-open" style="width: 13px; height: 13px;"></i> Degree</span>
+              <span class="hud-spec-val">B.Tech Computer Science</span>
+            </div>
+            <div class="hud-spec-row">
+              <span class="hud-spec-key"><i data-lucide="map-pin" style="width: 13px; height: 13px;"></i> University</span>
+              <span class="hud-spec-val">Lovely Professional University</span>
+            </div>
+            <div class="hud-spec-row">
+              <span class="hud-spec-key"><i data-lucide="activity" style="width: 13px; height: 13px;"></i> Physical Foundation</span>
+              <span class="hud-spec-val warm">1000m District Gold</span>
+            </div>
+            <div class="hud-spec-row">
+              <span class="hud-spec-key"><i data-lucide="target" style="width: 13px; height: 13px;"></i> Main Direction</span>
+              <span class="hud-spec-val cyan">Cybersecurity</span>
+            </div>
+          </div>
+
+          <div class="hud-pulse-radar">
+            <div class="radar-telemetry">
+              <span class="radar-caption">CURRENT DIRECTIVE</span>
+              <span class="radar-value">C++, DSA, Systems &amp; Defensive Logic</span>
+            </div>
+            <i data-lucide="radio" style="width: 22px; height: 22px; color: var(--accent-cyan); animation: pulse-node 2s infinite ease-in-out;"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Hint -->
+      <div class="scroll-hint">
+        <span>SCROLL TO EXPLORE PATH</span>
+        <div class="scroll-track-line"></div>
+      </div>
+    </section>
+
+    <hr class="section-divider warm">
+
+    <!-- ====================================================================
+         SECTION 01: WHO I AM (VISUAL IDENTITY MATRIX)
+         ==================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="reveal-init">
+          <div class="section-meta-badge">01 // WHO I AM</div>
+          <h2 class="section-title">THE PERSON BEHIND THE JOURNEY.</h2>
+          <p class="identity-statement-lead">
+            "A Computer Science Engineering student exploring programming, data structures and cybersecurity."
+          </p>
+        </div>
+
+        <div class="identity-matrix-grid reveal-init delay-100">
+          <!-- Card 1: Academic Identity -->
+          <div class="identity-node-card">
+            <div class="identity-card-header">
+              <span class="identity-label">ACADEMIC PROFILE</span>
+              <div class="identity-icon">
+                <i data-lucide="graduation-cap" style="width: 18px; height: 18px;"></i>
+              </div>
+            </div>
+            <div>
+              <div class="identity-title-big">CSE STUDENT</div>
+              <div class="identity-subtext">Lovely Professional University • 2029</div>
+            </div>
+            <div class="identity-badge-row">
+              <span class="identity-pill cyan">2nd Year</span>
+              <span class="identity-pill cyan">CGPA 6.9</span>
+              <span class="identity-pill">2025 — 2029</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Core Engineering & Coding -->
+          <div class="identity-node-card">
+            <div class="identity-card-header">
+              <span class="identity-label">CORE ENGINEERING</span>
+              <div class="identity-icon">
+                <i data-lucide="code-2" style="width: 18px; height: 18px;"></i>
+              </div>
+            </div>
+            <div>
+              <div class="identity-title-big">CODING &amp; SYSTEMS</div>
+              <div class="identity-subtext">Building deterministic logic and algorithms</div>
+            </div>
+            <div class="identity-badge-row">
+              <span class="identity-pill cyan">C++</span>
+              <span class="identity-pill cyan">DSA</span>
+              <span class="identity-pill">Python</span>
+              <span class="identity-pill">C</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Cybersecurity Trajectory -->
+          <div class="identity-node-card">
+            <div class="identity-card-header">
+              <span class="identity-label">ACTIVE FOCUS</span>
+              <div class="identity-icon">
+                <i data-lucide="shield" style="width: 18px; height: 18px;"></i>
+              </div>
+            </div>
+            <div>
+              <div class="identity-title-big">CYBERSECURITY</div>
+              <div class="identity-subtext">Exploring defensive architectures and networks</div>
+            </div>
+            <div class="identity-badge-row">
+              <span class="identity-pill cyan">Ethical Hacking</span>
+              <span class="identity-pill cyan">Systems Security</span>
+              <span class="identity-pill">Networks</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Physical Foundation & Sports -->
+          <div class="identity-node-card">
+            <div class="identity-card-header">
+              <span class="identity-label">PHYSICAL MINDSET</span>
+              <div class="identity-icon warm">
+                <i data-lucide="activity" style="width: 18px; height: 18px;"></i>
+              </div>
+            </div>
+            <div>
+              <div class="identity-title-big">BEYOND THE SCREEN</div>
+              <div class="identity-subtext">Athletics, competitive endurance, and grit</div>
+            </div>
+            <div class="identity-badge-row">
+              <span class="identity-pill warm">1000m Gold</span>
+              <span class="identity-pill">Running</span>
+              <span class="identity-pill">Football</span>
+              <span class="identity-pill">Cricket</span>
+              <span class="identity-pill">Gaming</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ====================================================================
+         SECTION 02: THE MINDSET (SEQUENCE & INTERACTIVE STORY WAVE)
+         ==================================================================== -->
+    <section class="section" id="mindset">
+      <div class="container">
+        <div class="reveal-init">
+          <div class="section-meta-badge warm">02 // THE MINDSET</div>
+          <h2 class="section-title">CONNECTING REAL LIFE AND TECHNOLOGY.</h2>
+          <p class="section-subtitle">
+            How physical movement, competition, and endurance transform directly into algorithmic logic and defensive systems.
+          </p>
+        </div>
+
+        <div class="mindset-stage reveal-init delay-100" style="margin-top: 2rem;">
+          <!-- Visual Sequence Bar -->
+          <div class="mindset-sequence-bar">
+            <span class="mindset-seq-item warm">RUN</span>
+            <span style="color: var(--text-dim);">→</span>
+            <span class="mindset-seq-item warm">DISCIPLINE</span>
+            <span style="color: var(--text-dim);">→</span>
+            <span class="mindset-seq-item">LEARN</span>
+            <span style="color: var(--text-dim);">→</span>
+            <span class="mindset-seq-item cyan">BUILD</span>
+            <span style="color: var(--text-dim);">→</span>
+            <span class="mindset-seq-item cyan">SECURE</span>
+          </div>
+
+          <!-- Interactive Story Wave Canvas -->
+          <div class="mindset-track-canvas-wrapper">
+            <canvas id="story-canvas"></canvas>
+          </div>
+
+          <!-- 5 Mindset Phase Cards -->
+          <div class="mindset-phases-grid">
+            <div class="mindset-phase-card" data-phase="0">
+              <div class="phase-step">01 // MOVEMENT</div>
+              <h3 class="phase-title">Run</h3>
+              <p class="phase-desc">
+                Pacing, stride cadence, and physical stamina under competitive pressure.
+              </p>
+            </div>
+
+            <div class="mindset-phase-card" data-phase="1">
+              <div class="phase-step">02 // FORTITUDE</div>
+              <h3 class="phase-title">Discipline</h3>
+              <p class="phase-desc">
+                Daily routine, pushing through physical fatigue, and analyzing defeats with humility.
+              </p>
+            </div>
+
+            <div class="mindset-phase-card" data-phase="2">
+              <div class="phase-step">03 // LOGIC</div>
+              <h3 class="phase-title">Learn</h3>
+              <p class="phase-desc">
+                Translating endurance into C++ algorithmic mastery and structured DSA problem solving.
+              </p>
+            </div>
+
+            <div class="mindset-phase-card" data-phase="3">
+              <div class="phase-step">04 // SYSTEMS</div>
+              <h3 class="phase-title">Build</h3>
+              <p class="phase-desc">
+                Constructing deterministic software, memory bounds, and low-level system interactions.
+              </p>
+            </div>
+
+            <div class="mindset-phase-card" data-phase="4">
+              <div class="phase-step">05 // DEFENSE</div>
+              <h3 class="phase-title">Secure</h3>
+              <p class="phase-desc">
+                Anticipating system vulnerabilities to construct resilient digital defenses.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ====================================================================
+         SECTION 03: EDUCATION (VISUAL PATH TIMELINE)
+         ==================================================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="reveal-init" style="text-align: center; max-width: 650px; margin: 0 auto 1.5rem;">
+          <div class="section-meta-badge">03 // EDUCATION</div>
+          <h2 class="section-title">ACADEMIC FOUNDATION</h2>
+          <p class="section-subtitle" style="margin: 0.5rem auto 0;">
+            A continuous progression through foundational schooling and university engineering.
+          </p>
+        </div>
+
+        <div class="edu-journey-visual-wrapper reveal-init delay-100">
+          <div class="edu-journey-path"></div>
+
+          <!-- Stage 1: High School -->
+          <div class="edu-stage-block">
+            <div class="edu-stage-node"></div>
+            <div class="edu-card-spatial">
+              <div class="edu-number-tag">01 // FOUNDATION</div>
+              <h3 class="edu-inst-name">Anil Saraswati Vidya Mandir</h3>
+              <div class="edu-program">Secondary &amp; Senior Secondary Education</div>
+
+              <div class="edu-data-points-grid">
+                <div class="edu-data-item">
+                  <span class="edu-data-lbl">CLASS 10</span>
+                  <span class="edu-data-val warm">93%</span>
+                </div>
+                <div class="edu-data-item">
+                  <span class="edu-data-lbl">CLASS 12</span>
+                  <span class="edu-data-val warm">78%</span>
+                </div>
+                <div class="edu-data-item">
+                  <span class="edu-data-lbl">LEADERSHIP</span>
+                  <span class="edu-data-val" style="font-size: 0.85rem;">Discipline Head</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 2: University -->
+          <div class="edu-stage-block right-align">
+            <div class="edu-stage-node"></div>
+            <div class="edu-card-spatial">
+              <div class="edu-number-tag">02 // UNIVERSITY</div>
+              <h3 class="edu-inst-name">Lovely Professional University</h3>
+              <div class="edu-program">B.Tech — Computer Science Engineering (2025 — 2029)</div>
+
+              <div class="edu-data-points-grid">
+                <div class="edu-data-item">
+                  <span class="edu-data-lbl">STATUS</span>
+                  <span class="edu-data-val accent">2nd Year</span>
+                </div>
+                <div class="edu-data-item">
+                  <span class="edu-data-lbl">CURRENT CGPA</span>
+                  <span class="edu-data-val accent">6.9</span>
+                </div>
+                <div class="edu-data-item">
+                  <span class="edu-data-lbl">ACTIVE FOCUS</span>
+                  <span class="edu-data-val" style="font-size: 0.85rem;">C++ • DSA • Security</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Verified Resume / CV Stage -->
+        <div class="resume-showcase-stage reveal-init delay-100">
+          <div class="resume-showcase-info">
+            <div class="resume-showcase-badge">
+              <i data-lucide="file-check" style="width: 14px; height: 14px;"></i>
+              <span>VERIFIED ACADEMIC &amp; TECHNICAL RECORD</span>
+            </div>
+            <h3 class="resume-showcase-title">Curriculum Vitae &amp; Credentials</h3>
+            <p class="resume-showcase-desc">
+              Comprehensive academic milestones, technical stack, institutional discipline leadership, and athletic achievements formatted for review.
+            </p>
+          </div>
+          <div class="resume-cta-buttons">
+            <button class="btn-resume-view" data-open-modal="resume" aria-label="Open Interactive Resume Modal">
+              <i data-lucide="eye" style="width: 16px; height: 16px;"></i>
+              <span>VIEW RESUME</span>
+            </button>
+            <a href="assets/Harsh_Pandey_Resume.pdf" download="Harsh_Pandey_Resume.pdf" class="btn-resume-download" aria-label="Download Harsh Pandey CV as PDF">
+              <i data-lucide="download" style="width: 16px; height: 16px;"></i>
+              <span>DOWNLOAD CV</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ====================================================================
+         SECTION 04: SKILLS ECOSYSTEM (NO FAKE PROGRESS BARS)
+         ==================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="reveal-init">
+          <div class="section-meta-badge">04 // WHAT I BUILD WITH</div>
+          <h2 class="section-title">TECHNICAL ECOSYSTEM</h2>
+          <p class="section-subtitle">
+            Categorized technical capabilities. Hover over any technology to highlight interconnected components across the stack.
+          </p>
+        </div>
+
+        <!-- Center Anchor Badge -->
+        <div class="skills-constellation-hub reveal-init delay-100" style="margin-top: 2rem;">
+          <i data-lucide="cpu" style="width: 18px; height: 18px;"></i>
+          <span>CORE ANCHOR: HARSH PANDEY</span>
+        </div>
+
+        <!-- Filter Navigation -->
+        <div class="skills-filter-nav reveal-init delay-100">
+          <button class="skill-filter-btn active" data-category="all">ALL CAPABILITIES</button>
+          <button class="skill-filter-btn" data-category="programming">PROGRAMMING</button>
+          <button class="skill-filter-btn" data-category="frontend">WEB</button>
+          <button class="skill-filter-btn" data-category="database">DATABASES</button>
+          <button class="skill-filter-btn" data-category="tools">TOOLS</button>
+          <button class="skill-filter-btn" data-category="core-security">CORE &amp; SECURITY</button>
+        </div>
+
+        <!-- Skill Clusters Grid -->
+        <div class="skills-clusters-grid reveal-init delay-200">
+          <!-- Programming Languages -->
+          <div class="skill-cluster-card" data-category="programming">
+            <div class="cluster-header">
+              <span class="cluster-title">
+                <i data-lucide="code-2" style="width: 16px; height: 16px; color: var(--accent-cyan);"></i>
+                PROGRAMMING
+              </span>
+              <span class="cluster-count">4 LANGUAGES</span>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-pill" data-skill="c">
+                <span class="skill-indicator-dot"></span>
+                <span>C</span>
+              </div>
+              <div class="skill-pill" data-skill="c++">
+                <span class="skill-indicator-dot"></span>
+                <span>C++</span>
+              </div>
+              <div class="skill-pill" data-skill="python">
+                <span class="skill-indicator-dot"></span>
+                <span>Python</span>
+              </div>
+              <div class="skill-pill" data-skill="javascript">
+                <span class="skill-indicator-dot"></span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web / Frontend -->
+          <div class="skill-cluster-card" data-category="frontend">
+            <div class="cluster-header">
+              <span class="cluster-title">
+                <i data-lucide="layout" style="width: 16px; height: 16px; color: var(--accent-blue);"></i>
+                WEB
+              </span>
+              <span class="cluster-count">2 TECHNOLOGIES</span>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-pill" data-skill="html">
+                <span class="skill-indicator-dot"></span>
+                <span>HTML</span>
+              </div>
+              <div class="skill-pill" data-skill="css">
+                <span class="skill-indicator-dot"></span>
+                <span>CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database Management -->
+          <div class="skill-cluster-card" data-category="database">
+            <div class="cluster-header">
+              <span class="cluster-title">
+                <i data-lucide="database" style="width: 16px; height: 16px; color: #a78bfa;"></i>
+                DATABASE
+              </span>
+              <span class="cluster-count">2 TECHNOLOGIES</span>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-pill" data-skill="rdbms">
+                <span class="skill-indicator-dot"></span>
+                <span>RDBMS</span>
+              </div>
+              <div class="skill-pill" data-skill="postgresql">
+                <span class="skill-indicator-dot"></span>
+                <span>PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Developer Tools -->
+          <div class="skill-cluster-card" data-category="tools">
+            <div class="cluster-header">
+              <span class="cluster-title">
+                <i data-lucide="wrench" style="width: 16px; height: 16px; color: #34d399;"></i>
+                TOOLS
+              </span>
+              <span class="cluster-count">3 TOOLS</span>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-pill" data-skill="git">
+                <span class="skill-indicator-dot"></span>
+                <span>Git</span>
+              </div>
+              <div class="skill-pill" data-skill="github">
+                <span class="skill-indicator-dot"></span>
+                <span>GitHub</span>
+              </div>
+              <div class="skill-pill" data-skill="canva">
+                <span class="skill-indicator-dot"></span>
+                <span>Canva</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Foundations -->
+          <div class="skill-cluster-card" data-category="core-security">
+            <div class="cluster-header">
+              <span class="cluster-title">
+                <i data-lucide="cpu" style="width: 16px; height: 16px; color: #fbbf24;"></i>
+                CORE
+              </span>
+              <span class="cluster-count">ALGORITHMS</span>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-pill" data-skill="dsa">
+                <span class="skill-indicator-dot"></span>
+                <span>DSA (Data Structures &amp; Algorithms)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Exploration & Interests -->
+          <div class="skill-cluster-card" data-category="core-security">
+            <div class="cluster-header">
+              <span class="cluster-title">
+                <i data-lucide="shield" style="width: 16px; height: 16px; color: var(--accent-cyan);"></i>
+                INTEREST
+              </span>
+              <span class="cluster-count">SPECIALIZATION</span>
+            </div>
+            <div class="skill-tags-group">
+              <div class="skill-pill" data-skill="cybersecurity">
+                <span class="skill-indicator-dot"></span>
+                <span>Cybersecurity</span>
+              </div>
+              <div class="skill-pill" data-skill="ethical-hacking">
+                <span class="skill-indicator-dot"></span>
+                <span>Ethical Hacking</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         THE SHIFT: VISUAL TRANSITION FROM PHYSICAL TO DIGITAL
+         ==================================================================== -->
+    <div class="container">
+      <div class="transition-banner-stage reveal-init">
+        <div class="section-meta-badge" style="margin-bottom: 0;">THE SHIFT // PHYSICAL → DIGITAL</div>
+        <div class="transition-path-flow">
+          <div class="transition-flow-node track">01 // TRACK</div>
+          <span style="color: var(--text-dim);">→</span>
+          <div class="transition-flow-node grid">02 // GRID</div>
+          <span style="color: var(--text-dim);">→</span>
+          <div class="transition-flow-node circuit">03 // CIRCUIT</div>
+          <span style="color: var(--text-dim);">→</span>
+          <div class="transition-flow-node network">04 // NETWORK</div>
+        </div>
+        <p class="transition-subtext">
+          As physical movement transforms into systems logic, the path evolves into a structured digital architecture.
+        </p>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 05: CYBERSECURITY SECTION (BALANCED 35% / 65% COCKPIT)
+         ==================================================================== -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="reveal-init">
+          <div class="section-meta-badge">05 // WHERE I'M HEADING</div>
+          <h2 class="section-title">BUILDING TOWARD CYBERSECURITY</h2>
+          <p class="section-subtitle">
+            Exploring defensive engineering, computer systems, and network pathways from first principles.
+          </p>
+        </div>
+
+        <div class="security-cockpit reveal-init delay-100" style="margin-top: 2rem;">
+          <!-- Visual Trajectory Flow Bar -->
+          <div class="security-visual-flow-bar">
+            <div class="flow-step"><i data-lucide="sparkles" style="width: 13px; height: 13px;"></i> INPUT</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step"><i data-lucide="network" style="width: 13px; height: 13px;"></i> NETWORK</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step"><i data-lucide="cpu" style="width: 13px; height: 13px;"></i> SYSTEM</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step active"><i data-lucide="shield" style="width: 13px; height: 13px; color: var(--accent-cyan);"></i> SECURITY</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-step active" style="color: #34d399;"><i data-lucide="lock" style="width: 13px; height: 13px; color: #34d399;"></i> PROTECTED CORE</div>
+          </div>
+
+          <!-- Exact Balanced 35% / 65% Desktop Composition Grid -->
+          <div class="security-composition-grid">
+            <!-- LEFT 35%: Short intro & 3 compact concept cards of equal height -->
+            <div class="security-left-column">
+              <div class="security-left-intro">
+                <h3 class="security-left-heading">Defensive Architecture</h3>
+                <p class="security-left-desc">
+                  Building deep systems knowledge to understand vulnerabilities and construct resilient digital defenses.
+                </p>
+              </div>
+
+              <div class="security-cards-stack">
+                <!-- Concept Card 01 -->
+                <div class="security-compact-card">
+                  <div class="security-compact-icon">
+                    <i data-lucide="cpu" style="width: 16px; height: 16px;"></i>
+                  </div>
+                  <div>
+                    <div class="security-compact-num">01 // ARCHITECTURE</div>
+                    <h4 class="security-compact-title">SYSTEMS</h4>
+                    <p class="security-compact-text">Understanding operating systems, low-level runtime, and C++ memory safety bounds.</p>
+                  </div>
+                </div>
+
+                <!-- Concept Card 02 -->
+                <div class="security-compact-card">
+                  <div class="security-compact-icon">
+                    <i data-lucide="network" style="width: 16px; height: 16px;"></i>
+                  </div>
+                  <div>
+                    <div class="security-compact-num">02 // PROTOCOLS</div>
+                    <h4 class="security-compact-title">NETWORKS</h4>
+                    <p class="security-compact-text">Analyzing packet serialization, network routing, and multi-tier perimeter topologies.</p>
+                  </div>
+                </div>
+
+                <!-- Concept Card 03 -->
+                <div class="security-compact-card">
+                  <div class="security-compact-icon">
+                    <i data-lucide="shield-check" style="width: 16px; height: 16px;"></i>
+                  </div>
+                  <div>
+                    <div class="security-compact-num">03 // DEFENSE</div>
+                    <h4 class="security-compact-title">ETHICAL HACKING</h4>
+                    <p class="security-compact-text">Exploring security from a constructive perspective to build hardened software.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT 65%: Clean Network Architecture & Defense Topology Visualization -->
+            <div class="security-right-visualization">
+              <div class="vis-header">
+                <span>DIGITAL SYSTEM TOPOLOGY // DEFENSE ARCHITECTURE</span>
+                <div class="monitor-status">
+                  <span class="status-dot"></span>
+                  <span>SYSTEM NORMAL</span>
+                </div>
+              </div>
+
+              <div class="vis-canvas-container">
+                <canvas id="security-topology-canvas"></canvas>
+              </div>
+
+              <div class="vis-footer">
+                <span>FLOW: INPUT → NETWORK → SYSTEM → SECURITY → PROTECTED CORE</span>
+                <span style="color: var(--accent-cyan); font-weight: 600;">ACTIVE TELEMETRY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ====================================================================
+         SECTION 06: SELECTED WORK (BLUEPRINT DOCK — ON HOLD)
+         ==================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="reveal-init">
+          <div class="section-meta-badge">06 // SELECTED WORK</div>
+          <h2 class="section-title">PROJECT BLUEPRINT DOCK</h2>
+          <p class="section-subtitle">
+            Real software requires deliberate architecture. Projects will appear here as they are built.
+          </p>
+        </div>
+
+        <!-- Work In Progress Alert Banner -->
+        <div class="wip-alert-banner reveal-init delay-100" style="margin-top: 2rem;">
+          <div class="wip-icon">
+            <i data-lucide="hammer" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div class="wip-text">
+            <strong>WORK IN PROGRESS:</strong> Projects will appear here as they are built. Deliberate engineering takes rigorous testing and architecture.
+          </div>
+        </div>
+
+        <!-- Project Category Filter Tabs -->
+        <div class="project-filter-nav reveal-init delay-150" style="margin-top: 1.5rem;">
+          <button class="project-filter-btn active" data-filter="all">ALL BLUEPRINTS</button>
+          <button class="project-filter-btn" data-filter="rd">IN ACTIVE R&amp;D</button>
+          <button class="project-filter-btn" data-filter="conception">CONCEPTION</button>
+          <button class="project-filter-btn" data-filter="completed">COMPLETED BUILDS</button>
+        </div>
+
+        <!-- Reusable Blueprint Architecture Cards (Ready for Future Semesters) -->
+        <div class="blueprint-grid reveal-init delay-200">
+          <!-- Blueprint Card 01 -->
+          <div class="blueprint-card upcoming">
+            <div>
+              <div class="blueprint-badge">
+                <i data-lucide="code" style="width: 12px; height: 12px;"></i>
+                IN ACTIVE R&amp;D
+              </div>
+              <div class="blueprint-number">PROJECT ID // 01</div>
+              <h3 class="blueprint-title">C++ High-Performance Algorithm Engine</h3>
+              <p class="blueprint-desc">
+                Custom memory-efficient data structures, graph traversals, and algorithmic benchmarking suites.
+              </p>
+            </div>
+
+            <div class="blueprint-schema-spec">
+              <div class="spec-row">
+                <span class="spec-key">FOCUS:</span>
+                <span class="spec-val">Time/Space Complexity &amp; Memory Bounds</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">STACK:</span>
+                <span class="spec-val">C++ • CMake • Algorithms</span>
+              </div>
+            </div>
+
+            <div class="blueprint-tech-stack">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">DSA</span>
+              <span class="tech-tag">Systems</span>
+            </div>
+          </div>
+
+          <!-- Blueprint Card 02 -->
+          <div class="blueprint-card upcoming">
+            <div>
+              <div class="blueprint-badge">
+                <i data-lucide="shield" style="width: 12px; height: 12px;"></i>
+                IN ACTIVE R&amp;D
+              </div>
+              <div class="blueprint-number">PROJECT ID // 02</div>
+              <h3 class="blueprint-title">Network Packet Inspector &amp; Protocol Analyzer</h3>
+              <p class="blueprint-desc">
+                Lightweight network telemetry tool for capturing packets, parsing headers, and evaluating protocol compliance.
+              </p>
+            </div>
+
+            <div class="blueprint-schema-spec">
+              <div class="spec-row">
+                <span class="spec-key">FOCUS:</span>
+                <span class="spec-val">Packet Deserialization &amp; Header Validation</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">STACK:</span>
+                <span class="spec-val">Python • Sockets • Telemetry</span>
+              </div>
+            </div>
+
+            <div class="blueprint-tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Sockets</span>
+              <span class="tech-tag">Security</span>
+            </div>
+          </div>
+
+          <!-- Blueprint Card 03 -->
+          <div class="blueprint-card upcoming">
+            <div>
+              <div class="blueprint-badge">
+                <i data-lucide="database" style="width: 12px; height: 12px;"></i>
+                IN CONCEPTION
+              </div>
+              <div class="blueprint-number">PROJECT ID // 03</div>
+              <h3 class="blueprint-title">Relational Query Benchmarking Tool</h3>
+              <p class="blueprint-desc">
+                Analytical utility exploring PostgreSQL indexing strategies, execution costs, and transaction isolation.
+              </p>
+            </div>
+
+            <div class="blueprint-schema-spec">
+              <div class="spec-row">
+                <span class="spec-key">FOCUS:</span>
+                <span class="spec-val">Query Cost Optimization &amp; ACID Guarantees</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">STACK:</span>
+                <span class="spec-val">PostgreSQL • SQL • Python</span>
+              </div>
+            </div>
+
+            <div class="blueprint-tech-stack">
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">RDBMS</span>
+              <span class="tech-tag">SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ====================================================================
+         SECTION 07: BEYOND THE SCREEN (SPORTS & SCHOOL RESPONSIBILITY)
+         ==================================================================== -->
+    <section class="section" id="beyond">
+      <div class="container">
+        <div class="reveal-init">
+          <div class="section-meta-badge warm">07 // BEYOND THE SCREEN</div>
+          <h2 class="section-title">ATHLETICS, DISCIPLINE &amp; LEADERSHIP</h2>
+          <p class="section-subtitle">
+            Representing sports and competitive pursuits as a core foundation of personal identity and work ethic.
+          </p>
+        </div>
+
+        <div class="sports-showcase-grid reveal-init delay-100" style="margin-top: 2rem;">
+          <!-- 1000m Running Narrative Card with Physical Track Visual -->
+          <div class="running-visual-path-card">
+            <div>
+              <div class="section-meta-badge warm" style="margin-bottom: 0.75rem;">1000M RUNNING STORY</div>
+              <h3 class="running-title">District Champion &amp; State Level Representation</h3>
+              
+              <!-- 4-Step Track Progression -->
+              <div class="track-steps-horizontal">
+                <div class="track-step-node">
+                  <span class="track-step-node-num">01</span>
+                  <span class="track-step-node-title">1000M</span>
+                  <span class="track-step-node-sub">Distance</span>
+                </div>
+                <div class="track-step-node gold">
+                  <span class="track-step-node-num">02</span>
+                  <span class="track-step-node-title">DISTRICT</span>
+                  <span class="track-step-node-sub" style="color: #fbbf24;">Won (Gold)</span>
+                </div>
+                <div class="track-step-node active">
+                  <span class="track-step-node-num">03</span>
+                  <span class="track-step-node-title">REPRESENTED</span>
+                  <span class="track-step-node-sub">District</span>
+                </div>
+                <div class="track-step-node">
+                  <span class="track-step-node-num">04</span>
+                  <span class="track-step-node-title">STATE</span>
+                  <span class="track-step-node-sub">Participated</span>
+                </div>
+              </div>
+
+              <p class="running-story-text">
+                Won at the district level and earned the opportunity to represent the district at the state level competition. At the state level, participated with full effort against the state's best runners.
+              </p>
+              <p class="running-story-text" style="color: #fbbf24; font-weight: 600;">
+                The takeaway: Athletic competition builds unshakeable discipline, mental persistence through fatigue, and the resilience to keep solving difficult problems.
+              </p>
+            </div>
+          </div>
+
+          <!-- Beyond Screen Grid (Cricket, Football, Running, Gaming, Coding, Hackathon) -->
+          <div class="beyond-interests-grid">
+            <div class="interest-tile">
+              <div class="interest-icon">
+                <i data-lucide="trophy" style="width: 20px; height: 20px;"></i>
+              </div>
+              <h4 class="interest-name">Cricket</h4>
+              <p class="interest-caption">Game reading, situational tactics, and patience.</p>
+            </div>
+
+            <div class="interest-tile">
+              <div class="interest-icon">
+                <i data-lucide="target" style="width: 20px; height: 20px;"></i>
+              </div>
+              <h4 class="interest-name">Football</h4>
+              <p class="interest-caption">Spatial awareness, tempo, and defensive coordination.</p>
+            </div>
+
+            <div class="interest-tile">
+              <div class="interest-icon">
+                <i data-lucide="activity" style="width: 20px; height: 20px;"></i>
+              </div>
+              <h4 class="interest-name">Running</h4>
+              <p class="interest-caption">1000m endurance, pacing, and cardiovascular stamina.</p>
+            </div>
+
+            <div class="interest-tile">
+              <div class="interest-icon">
+                <i data-lucide="gamepad-2" style="width: 20px; height: 20px;"></i>
+              </div>
+              <h4 class="interest-name">Gaming</h4>
+              <p class="interest-caption">Rapid reflexes, system mastery, and strategy.</p>
+            </div>
+
+            <!-- Python Hackathon Note -->
+            <div class="hackathon-note">
+              <i data-lucide="zap" style="width: 18px; height: 18px; color: var(--accent-cyan); flex-shrink: 0;"></i>
+              <span>
+                <span class="hackathon-tag">PYTHON HACKATHON:</span> Participated in a competitive Python hackathon.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- School Responsibility Section -->
+        <div class="leadership-stage-box reveal-init delay-100">
+          <div class="leadership-header-row">
+            <div>
+              <h3 class="leadership-role-big">School Discipline In-Charge</h3>
+              <div class="leadership-org-tag">Anil Saraswati Vidya Mandir</div>
+            </div>
+            <div class="btn-status-indicator">
+              <span class="status-dot"></span>
+              <span>INSTITUTIONAL LEADERSHIP</span>
+            </div>
+          </div>
+
+          <div class="leadership-nodes-grid">
+            <div class="responsibility-node-card">
+              <span class="resp-node-num">01 // ORDER</span>
+              <h4 class="resp-node-title">Discipline</h4>
+              <p class="resp-node-text">Maintaining assembly decorum and enforcing institutional standards across cohorts.</p>
+            </div>
+
+            <div class="responsibility-node-card">
+              <span class="resp-node-num">02 // MEDIATION</span>
+              <h4 class="resp-node-title">Conflict Prevention</h4>
+              <p class="resp-node-text">Proactively addressing peer friction and maintaining a cooperative environment.</p>
+            </div>
+
+            <div class="responsibility-node-card">
+              <span class="resp-node-num">03 // STANDARDS</span>
+              <h4 class="resp-node-title">Responsibility</h4>
+              <p class="resp-node-text">Guiding peer conduct constructively and setting personal accountability.</p>
+            </div>
+
+            <div class="responsibility-node-card">
+              <span class="resp-node-num">04 // DECISION</span>
+              <h4 class="resp-node-title">Decision Making</h4>
+              <p class="resp-node-text">Acting decisively and reporting critical issues directly to the Principal’s office.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ====================================================================
+         SECTION 08: CONNECT (4 LARGE INTERACTIVE CARDS — NO FORM)
+         ==================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-hub-wrapper reveal-init">
+          <div class="contact-hub-intro">
+            <div class="section-meta-badge">08 // CONNECT</div>
+            <h2 class="contact-hub-heading headline-gradient">LET'S BUILD WHAT'S NEXT.</h2>
+            <p class="contact-hub-subtext">
+              Interested in discussing C++, systems engineering, cybersecurity, or collaboration? Reach out directly.
+            </p>
+          </div>
+
+          <!-- 4 Large Interactive Contact Cards -->
+          <div class="contact-cards-grid">
+            <!-- 1. Direct Email Card -->
+            <a href="mailto:pandeyharshvij@gmail.com" class="contact-hub-card" title="Send Direct Email">
+              <div>
+                <div class="contact-card-top">
+                  <div class="contact-hub-icon">
+                    <i data-lucide="mail" style="width: 22px; height: 22px;"></i>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="contact-card-action-icon" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="contact-hub-meta-label">DIRECT EMAIL</div>
+                <div class="contact-hub-main-val">pandeyharshvij@gmail.com</div>
+              </div>
+              <div class="contact-card-btn-strip">
+                <button class="btn-contact-action" data-copy="pandeyharshvij@gmail.com">
+                  <i data-lucide="copy" style="width: 13px; height: 13px;"></i>
+                  <span>Copy Address</span>
+                </button>
+              </div>
+            </a>
+
+            <!-- 2. Phone Card -->
+            <a href="tel:9792521629" class="contact-hub-card" title="Call Direct Number">
+              <div>
+                <div class="contact-card-top">
+                  <div class="contact-hub-icon">
+                    <i data-lucide="phone" style="width: 22px; height: 22px;"></i>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="contact-card-action-icon" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="contact-hub-meta-label">PHONE NUMBER</div>
+                <div class="contact-hub-main-val">+91 9792521629</div>
+              </div>
+              <div class="contact-card-btn-strip">
+                <button class="btn-contact-action" data-copy="9792521629">
+                  <i data-lucide="copy" style="width: 13px; height: 13px;"></i>
+                  <span>Copy Number</span>
+                </button>
+              </div>
+            </a>
+
+            <!-- 3. GitHub Card -->
+            <a href="https://github.com/Harsh-Pandey-2007" target="_blank" rel="noopener noreferrer" class="contact-hub-card" title="Visit GitHub Profile">
+              <div>
+                <div class="contact-card-top">
+                  <div class="contact-hub-icon">
+                    <i data-lucide="github" style="width: 22px; height: 22px;"></i>
+                  </div>
+                  <i data-lucide="external-link" class="contact-card-action-icon" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="contact-hub-meta-label">GITHUB PROFILE</div>
+                <div class="contact-hub-main-val">Harsh-Pandey-2007</div>
+              </div>
+              <div class="contact-card-btn-strip">
+                <span class="btn-contact-action">
+                  <span>View Repositories</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- 4. LinkedIn Card -->
+            <a href="https://www.linkedin.com/in/harshpandey9792/" target="_blank" rel="noopener noreferrer" class="contact-hub-card" title="Visit LinkedIn Profile">
+              <div>
+                <div class="contact-card-top">
+                  <div class="contact-hub-icon">
+                    <i data-lucide="linkedin" style="width: 22px; height: 22px;"></i>
+                  </div>
+                  <i data-lucide="external-link" class="contact-card-action-icon" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div class="contact-hub-meta-label">LINKEDIN NETWORK</div>
+                <div class="contact-hub-main-val">harshpandey9792</div>
+              </div>
+              <div class="contact-card-btn-strip">
+                <span class="btn-contact-action">
+                  <span>Connect on LinkedIn</span>
+                </span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Quick Email Preset Composer (No backend required) -->
+          <div class="email-presets-block reveal-init delay-150">
+            <div class="email-presets-header">
+              <i data-lucide="send" style="width: 14px; height: 14px; color: var(--accent-cyan);"></i>
+              <span>QUICK EMAIL COMPOSER // ONE-CLICK TOPICS</span>
+            </div>
+            <div class="email-preset-pills">
+              <button class="email-preset-pill" data-subject="C++ &amp; Systems Collaboration" data-body="Hi Harsh,%0D%0A%0D%0AI would like to discuss C++, DSA, or systems engineering collaboration.">
+                <i data-lucide="code-2" style="width: 13px; height: 13px;"></i>
+                <span>Discuss C++ / Systems</span>
+              </button>
+              <button class="email-preset-pill" data-subject="Cybersecurity Discussion &amp; Defense Architecture" data-body="Hi Harsh,%0D%0A%0D%0AI came across your cybersecurity trajectory and would like to connect on defensive architectures.">
+                <i data-lucide="shield" style="width: 13px; height: 13px;"></i>
+                <span>Cybersecurity Discussion</span>
+              </button>
+              <button class="email-preset-pill" data-subject="Engineering &amp; Internship Opportunities" data-body="Hi Harsh,%0D%0A%0D%0AWe are interested in discussing engineering and internship opportunities with you.">
+                <i data-lucide="briefcase" style="width: 13px; height: 13px;"></i>
+                <span>Opportunities &amp; Roles</span>
+              </button>
+              <button class="email-preset-pill" data-subject="General Inquiry &amp; Networking" data-body="Hi Harsh,%0D%0A%0D%0AWanted to reach out and connect regarding your portfolio and engineering journey.">
+                <i data-lucide="message-square" style="width: 13px; height: 13px;"></i>
+                <span>General Networking</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FINAL OUTRO LOCKUP: "THE PERSON BEHIND THE SYSTEM."
+         ==================================================================== -->
+    <section class="outro-section">
+      <div class="container outro-content reveal-init">
+        <div class="outro-super-title">// THE FINAL DESTINATION</div>
+        <h2 class="outro-main-message headline-gradient">
+          THE PERSON BEHIND THE SYSTEM.
+        </h2>
+        <div class="outro-author-block">
+          <strong>HARSH PANDEY</strong>
+          <span>CSE STUDENT // BUILDING TOWARD CYBERSECURITY</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================================================================
+       MINIMAL FOOTER
+       ==================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="footer-title">HARSH PANDEY</div>
+        <div class="footer-tagline">
+          "The Dual World // From Real Life to Digital"
+        </div>
+      </div>
+
+      <div class="footer-links-row">
+        <a href="https://github.com/Harsh-Pandey-2007" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/harshpandey9792/" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <a href="mailto:pandeyharshvij@gmail.com">
+          pandeyharshvij@gmail.com
+        </a>
+        <button class="back-to-top-btn" aria-label="Back to Top">
+          <span>BACK TO TOP</span>
+          <i data-lucide="arrow-up" style="width: 14px; height: 14px;"></i>
+        </button>
+      </div>
+    </div>
+    <div class="container" style="margin-top: 1.5rem; border-top: 1px solid var(--border-subtle); padding-top: 1.25rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-dim); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
+      <span>© 2026 Harsh Pandey. All rights reserved.</span>
+      <span>The Dual World • Lovely Professional University (2025—2029)</span>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       INTERACTIVE RESUME / CV MODAL
+       ==================================================================== -->
+  <div id="resume-modal" class="resume-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" aria-hidden="true">
+    <div class="resume-modal-container">
+      <div class="resume-modal-header">
+        <div class="resume-modal-title" id="resume-modal-title">
+          <i data-lucide="file-text" style="width: 16px; height: 16px; color: var(--accent-cyan);"></i>
+          <span>HARSH PANDEY // CURRICULUM VITAE</span>
+        </div>
+        <div class="resume-modal-controls">
+          <button class="btn-modal-action" data-print-resume title="Print / Save as PDF">
+            <i data-lucide="printer" style="width: 14px; height: 14px;"></i>
+            <span>Print</span>
+          </button>
+          <a href="assets/Harsh_Pandey_Resume.pdf" download="Harsh_Pandey_Resume.pdf" class="btn-modal-action" title="Download PDF File">
+            <i data-lucide="download" style="width: 14px; height: 14px;"></i>
+            <span>PDF</span>
+          </a>
+          <button class="btn-close-modal" data-close-modal aria-label="Close Resume Modal">
+            <i data-lucide="x" style="width: 16px; height: 16px;"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="resume-modal-body">
+        <div class="resume-sheet-header">
+          <div class="resume-sheet-name">HARSH PANDEY</div>
+          <div class="resume-sheet-headline">B.Tech Computer Science Engineering Student | Lovely Professional University (2025—2029)</div>
+          <div class="resume-sheet-contacts">
+            <span><i data-lucide="mail" style="width: 12px; height: 12px;"></i> pandeyharshvij@gmail.com</span>
+            <span><i data-lucide="phone" style="width: 12px; height: 12px;"></i> +91 9792521629</span>
+            <span><i data-lucide="github" style="width: 12px; height: 12px;"></i> Harsh-Pandey-2007</span>
+            <span><i data-lucide="linkedin" style="width: 12px; height: 12px;"></i> harshpandey9792</span>
+          </div>
+        </div>
+
+        <!-- 1. Education -->
+        <div class="resume-sheet-section">
+          <div class="resume-section-heading">1. Education</div>
+          <div class="resume-entry-block">
+            <div class="resume-entry-top">
+              <div class="resume-entry-title">Lovely Professional University (LPU), Punjab</div>
+              <div class="resume-entry-meta">2025 — 2029 (Currently: 2nd Year)</div>
+            </div>
+            <div class="resume-entry-sub">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</div>
+            <ul class="resume-bullet-list">
+              <li>Current Cumulative CGPA: <strong>6.9 / 10.0</strong></li>
+              <li>Core Focus: C++, Data Structures &amp; Algorithms, Computer Systems, Defensive Cybersecurity Foundations.</li>
+            </ul>
+          </div>
+
+          <div class="resume-entry-block">
+            <div class="resume-entry-top">
+              <div class="resume-entry-title">Anil Saraswati Vidya Mandir</div>
+              <div class="resume-entry-meta">Completed</div>
+            </div>
+            <div class="resume-entry-sub">Senior Secondary &amp; High School</div>
+            <ul class="resume-bullet-list">
+              <li>Class 10 (Secondary School Examination): <strong>93%</strong></li>
+              <li>Class 12 (Senior Secondary Certificate Examination): <strong>78%</strong></li>
+              <li>Leadership Role: <strong>School Discipline In-Charge</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. Technical Capabilities -->
+        <div class="resume-sheet-section">
+          <div class="resume-section-heading">2. Technical Capabilities</div>
+          <ul class="resume-bullet-list">
+            <li><strong>Programming Languages:</strong> C, C++, Python, JavaScript</li>
+            <li><strong>Core Engineering:</strong> Data Structures &amp; Algorithms (DSA), Algorithmic Complexity, Object-Oriented Systems</li>
+            <li><strong>Web &amp; Databases:</strong> HTML5, CSS3, RDBMS Foundations, PostgreSQL</li>
+            <li><strong>Developer Tools:</strong> Git, GitHub, Linux/Unix CLI, Canva</li>
+            <li><strong>Active Specialization:</strong> Systems Security, Network Topologies, Defensive Architecture, Ethical Hacking</li>
+          </ul>
+        </div>
+
+        <!-- 3. Leadership & Institutional Responsibility -->
+        <div class="resume-sheet-section">
+          <div class="resume-section-heading">3. Leadership &amp; Institutional Responsibility</div>
+          <div class="resume-entry-block">
+            <div class="resume-entry-title">School Discipline In-Charge — Anil Saraswati Vidya Mandir</div>
+            <ul class="resume-bullet-list">
+              <li><strong>Institutional Order:</strong> Supervised student assemblies, classroom decorum, and compliance with school guidelines.</li>
+              <li><strong>Conflict Mediation:</strong> Proactively intervened and defused peer disputes with objective communication.</li>
+              <li><strong>Critical Decision Making:</strong> Reported disciplinary matters directly to the Principal’s office.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4. Athletics, Endurance & Honors -->
+        <div class="resume-sheet-section">
+          <div class="resume-section-heading">4. Athletics, Endurance &amp; Honors</div>
+          <div class="resume-entry-block">
+            <div class="resume-entry-title">1000m Track Athletics — District Gold Medalist &amp; State Level Representative</div>
+            <ul class="resume-bullet-list">
+              <li>Won <strong>1st Place (Gold Medal)</strong> in the 1000m running competition at the District Level.</li>
+              <li>Represented the district at the State Level Athletic Championship.</li>
+              <li>Translated athletic mental endurance and perseverance directly into problem solving and engineering grit.</li>
+            </ul>
+          </div>
+          <div class="resume-entry-block">
+            <div class="resume-entry-title">Python Hackathon Participant</div>
+            <ul class="resume-bullet-list">
+              <li>Participated in a competitive Python hackathon and software prototyping sprint.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast HUD Notification -->
+  <div id="toast-hud" class="toast-hud" role="alert" aria-live="polite">
+    <i data-lucide="check-circle-2" style="width: 16px; height: 16px; color: var(--accent-cyan);"></i>
+    <span id="toast-msg">COPIED TO CLIPBOARD</span>
+  </div>
+
+  <!-- Firebase App & Analytics SDK -->
+  <script type="module" src="js/firebase-init.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/projects-data.js"></script>
+  <script src="js/webgl-track.js"></script>
+  <script src="js/story-canvas.js"></script>
+  <script src="js/skills-constellation.js"></script>
+  <script src="js/security-telemetry.js"></script>
+  <script src="js/projects-dock.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    // Initialize Lucide icons
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Dependencies & environments
+node_modules/
+node-env/
+.env*
+
+# OS & build caches
+.DS_Store
+.firebase/
+Thumbs.db

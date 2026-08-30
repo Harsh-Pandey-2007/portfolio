@@ -1,0 +1,22 @@
+{
+  "name": "harsh-pandey-portfolio",
+  "version": "1.0.0",
+  "description": "Harsh Pandey — From Track to Terminal Portfolio",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000",
+    "build": "echo 'Production static build ready in root directory'",
+    "deploy:vercel": "npx vercel --prod",
+    "deploy:firebase": "npx firebase-tools deploy"
+  },
+  "keywords": [
+    "portfolio",
+    "creative-development",
+    "cybersecurity",
+    "c++",
+    "dsa",
+    "threejs"
+  ],
+  "author": "Harsh Pandey",
+  "license": "MIT"
+}
